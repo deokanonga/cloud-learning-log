@@ -36,6 +36,7 @@ Daily hands-on AWS and DevOps labs. Every day follows the same loop:
 | 2026-11-30 | [Route 53 weighted routing and DNS basics](2026-11-30-route53-weighted-routing.md) | Weighted records 90/10, dig loop (19 to 1), record vs hosted zone vs name server, NS vs A |
 | 2026-12-01 | [Docker 1: images, containers and ports](2026-12-01-docker-1-images-and-containers.md) | Installed Docker, ran containers from the hello-world and nginx images, port mapping and port clash, foreground vs -d, pull vs run, cleanup |
 | 2026-12-02 | [Docker 2: my first Dockerfile and image](2026-12-02-docker-2-dockerfile-and-first-image.md) | Wrote a Flask app, a Dockerfile and built my first image, broke it (frozen image, wrong port), echo/wc/man |
+| 2026-12-03 | [CloudFormation: first stack and rollback](2026-12-03-cloudformation-stack-and-rollback.md) | Wrote a template, built a stack, broke it with a bad update and watched the rollback |
 
 ## Projects built along the way
 - [Serverless Photography Website](https://github.com/deokanonga/serverless-photography-website)
