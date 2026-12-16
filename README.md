@@ -40,6 +40,7 @@ Daily hands-on AWS and DevOps labs. Every day follows the same loop:
 | 2026-12-04 | [Drift detection, exam booked, Python check](2026-12-04-drift-detection-exam-booking-python-check.md) | Detected drift on my stack, deleted it cleanly, booked the CloudOps exam for Dec 8 |
 | 2026-12-09 | [CloudOps exam: first attempt and retake plan](2026-12-09-first-exam-attempt-and-retake-plan.md) | Did not pass the first attempt, read the score report, planned a retake for Dec 22 |
 | 2026-12-14 | [Docker image cache, non-root container, gunicorn](2026-12-14-docker-cache-non-root-and-exam-quizzes.md) | Fixed slow rebuilds with layer order, ran the container as a normal user, switched to gunicorn, scored 8/10 on two exam domains |
+| 2026-12-15 | [Push a Docker image to ECR and look inside it](2026-12-15-ecr-push-and-inside-the-image.md) | Created an ECR repository, pushed and pulled my image from CloudShell, opened the image to see its files, scored 4/10 on a cost quiz |
 
 ## Projects built along the way
 - [Serverless Photography Website](https://github.com/deokanonga/serverless-photography-website)
