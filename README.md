@@ -42,6 +42,7 @@ Daily hands-on AWS and DevOps labs. Every day follows the same loop:
 | 2026-12-14 | [Docker image cache, non-root container, gunicorn](2026-12-14-docker-cache-non-root-and-exam-quizzes.md) | Fixed slow rebuilds with layer order, ran the container as a normal user, switched to gunicorn, scored 8/10 on two exam domains |
 | 2026-12-15 | [Push a Docker image to ECR and look inside it](2026-12-15-ecr-push-and-inside-the-image.md) | Created an ECR repository, pushed and pulled my image from CloudShell, opened the image to see its files, scored 4/10 on a cost quiz |
 | 2026-12-16 | [Run my container on ECS Fargate and explore the AWS cost tools](2026-12-16-ecs-fargate-and-cost-tools.md) | Ran my ECR image on Fargate, tested it from the internet, deleted everything the same day, retook the cost quiz 4/10 to 8/10 |
+| 2026-12-17 | [Auto Scaling and a load balancer: self-healing, rolling updates and a broken template](2026-12-17-asg-alb-lab-self-healing-and-rolling-refresh.md) | Built launch template, target group, ALB and Auto Scaling group, killed a server and watched it heal, ran a rolling instance refresh, debugged a broken template version, deleted everything the same day |
 
 ## Projects built along the way
 - [Serverless Photography Website](https://github.com/deokanonga/serverless-photography-website)
