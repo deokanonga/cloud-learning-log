@@ -48,4 +48,6 @@ Daily hands-on AWS and DevOps labs. Every day follows the same loop:
 ## Projects built along the way
 - [Serverless Photography Website](https://github.com/deokanonga/serverless-photography-website)
 - [Serverless Client Tracker](https://github.com/deokanonga/serverless-client-tracker)
+- [EC2 Web Server Lab](https://github.com/deokanonga/ec2-web-server-lab)
+- [Containerized Flask App on ECR and Fargate](https://github.com/deokanonga/containerized-flask-ecr-fargate)
 
