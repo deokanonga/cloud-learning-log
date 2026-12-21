@@ -44,6 +44,7 @@ Daily hands-on AWS and DevOps labs. Every day follows the same loop:
 | 2026-12-16 | [Run my container on ECS Fargate and explore the AWS cost tools](2026-12-16-ecs-fargate-and-cost-tools.md) | Ran my ECR image on Fargate, tested it from the internet, deleted everything the same day, retook the cost quiz 4/10 to 8/10 |
 | 2026-12-17 | [Auto Scaling and a load balancer: self-healing, rolling updates and a broken template](2026-12-17-asg-alb-lab-self-healing-and-rolling-refresh.md) | Built launch template, target group, ALB and Auto Scaling group, killed a server and watched it heal, ran a rolling instance refresh, debugged a broken template version, deleted everything the same day |
 | 2026-12-19 | [Secrets Manager, latency routing and VPC peering](2026-12-19-secrets-manager-latency-routing-and-vpc-peering.md) | Stored and read a secret from CloudShell, tested latency routing with the Route 53 Test record tool, built a VPC peering with routes on both sides, saw AWS refuse overlapping ranges, deleted everything the same day |
+| 2026-12-20 | [CloudFormation change sets and replacement](2026-12-20-cloudformation-change-sets-and-replacement.md) | Built an SNS topic stack, previewed two updates with change sets (label change = Replacement False, name change = Replacement True), read the JSON, deleted the stack the same day |
 
 ## Projects built along the way
 - [Serverless Photography Website](https://github.com/deokanonga/serverless-photography-website)
