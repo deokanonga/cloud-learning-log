@@ -46,6 +46,7 @@ Daily hands-on AWS and DevOps labs. Every day follows the same loop:
 | 2026-12-19 | [Secrets Manager, latency routing and VPC peering](2026-12-19-secrets-manager-latency-routing-and-vpc-peering.md) | Stored and read a secret from CloudShell, tested latency routing with the Route 53 Test record tool, built a VPC peering with routes on both sides, saw AWS refuse overlapping ranges, deleted everything the same day |
 | 2026-12-20 | [CloudFormation change sets and replacement](2026-12-20-cloudformation-change-sets-and-replacement.md) | Built an SNS topic stack, previewed two updates with change sets (label change = Replacement False, name change = Replacement True), read the JSON, deleted the stack the same day |
 | 2026-12-21 | [Disaster recovery, StackSets and mock exam 2](2026-12-21-disaster-recovery-stacksets-and-mock-2.md) | Compared the 4 disaster recovery strategies, a snapshot copy to another Region was blocked by an organization policy, and scored 86% on a timed 65-question mock |
+| 2026-12-24 | [Kubernetes first Deployment and Service](2026-12-24-kubernetes-first-deployment-and-service.md) | Built a 3-Pod Deployment on Docker Desktop's Kubernetes, deleted a Pod and watched it self-heal, exposed it with a Service and reached it with curl; kind failed in CloudShell, so switched environments |
 
 ## Projects built along the way
 - [Serverless Photography Website](https://github.com/deokanonga/serverless-photography-website)
