@@ -48,6 +48,7 @@ Daily hands-on AWS and DevOps labs. Every day follows the same loop:
 | 2026-12-21 | [Disaster recovery, StackSets and mock exam 2](2026-12-21-disaster-recovery-stacksets-and-mock-2.md) | Compared the 4 disaster recovery strategies, a snapshot copy to another Region was blocked by an organization policy, and scored 86% on a timed 65-question mock |
 | 2026-12-24 | [Kubernetes first Deployment and Service](2026-12-24-kubernetes-first-deployment-and-service.md) | Built a 3-Pod Deployment on Docker Desktop's Kubernetes, deleted a Pod and watched it self-heal, exposed it with a Service and reached it with curl; kind failed in CloudShell, so switched environments |
 | 2026-12-25 | [Kubernetes ConfigMap, Secret and health probes](2026-12-25-kubernetes-configmap-secret-and-probes.md) | Fed settings and a password into Pods from a ConfigMap and Secret, saw why a restart is needed to pick up changes, then broke a liveness probe on purpose, read CrashLoopBackOff in the Pod events, and fixed it with a rolling update |
+| 2026-12-26 | [Kubernetes scaling, rolling updates and rollback](2026-12-26-kubernetes-scaling-rollouts-and-rollback.md) | Scaled a Deployment by hand and through the file, ran a rolling update, broke it with a bad image tag while the old Pods kept the app up, read the cause in the Pod events, and rolled back |
 
 ## Projects built along the way
 - [Serverless Photography Website](https://github.com/deokanonga/serverless-photography-website)
