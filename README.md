@@ -50,6 +50,7 @@ Daily hands-on AWS and DevOps labs. Every day follows the same loop:
 | 2026-12-25 | [Kubernetes ConfigMap, Secret and health probes](2026-12-25-kubernetes-configmap-secret-and-probes.md) | Fed settings and a password into Pods from a ConfigMap and Secret, saw why a restart is needed to pick up changes, then broke a liveness probe on purpose, read CrashLoopBackOff in the Pod events, and fixed it with a rolling update |
 | 2026-12-26 | [Kubernetes scaling, rolling updates and rollback](2026-12-26-kubernetes-scaling-rollouts-and-rollback.md) | Scaled a Deployment by hand and through the file, ran a rolling update, broke it with a bad image tag while the old Pods kept the app up, read the cause in the Pod events, and rolled back |
 | 2026-12-28 | [Kubernetes Project 1: inquiry API and Service ports](2026-12-28-kubernetes-project-1-inquiry-api-and-service-ports.md) | Built a small API image, ran it on Kubernetes behind a Service, killed a Pod and watched it come back, then broke the Service port and found the cause in the Endpoints |
+| 2026-12-30 | [Kubernetes Projects 2 and 3: config, probes, rolling update, scaling and rollback](2026-12-30-kubernetes-projects-2-and-3-config-probes-scaling-and-rollback.md) | Moved settings into a ConfigMap, added health probes, rolled out a new image with zero failed calls, scaled to 4, then broke a rollout on purpose, found the cause in the Events and rolled back |
 
 ## Projects built along the way
 - [Serverless Photography Website](https://github.com/deokanonga/serverless-photography-website)
